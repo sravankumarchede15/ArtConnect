@@ -1,0 +1,10 @@
+flask==3.0.0
+flask-cors==4.0.0
+numpy>=1.24.0
+Pillow>=10.0.0
+# Use tensorflow or tflite-runtime (lighter). Install one:
+# Option A (full TensorFlow, ~500MB):
+#   pip install tensorflow==2.15.0
+# Option B (lightweight TFLite only, ~5MB):
+#   pip install tflite-runtime
+tensorflow==2.15.0
